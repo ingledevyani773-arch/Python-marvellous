@@ -1,0 +1,13 @@
+#case1
+A=10
+B=10
+
+print(id (A))
+print(id (B))
+
+#case2
+A=[10]
+B=[10]
+
+print(id (A))
+print(id (B))

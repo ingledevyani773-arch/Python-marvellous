@@ -1,0 +1,2 @@
+Num=input("Enter a number :")
+print(type(Num))
